@@ -7,7 +7,7 @@ name = "Beszel Agent"
 description.en = "Agent for the Beszel server monitor"
 description.fr = "Agent pour le monitoring de serveurs Beszel"
 
-version = "0.21.2~ynh1"
+version = "0.22.0~ynh1"
 
 maintainers = ["tituspijean"]
 
@@ -62,12 +62,12 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = false
-    amd64.url = "https://github.com/henrygd/beszel/releases/download/v0.21.2/beszel-agent_linux_amd64.tar.gz"
-    amd64.sha256 = "0359a4c3b9d800ba865b2be4081c7f0df8ba29a8c5c0ac76e72f490f28496909"
-    arm64.url = "https://github.com/henrygd/beszel/releases/download/v0.21.2/beszel-agent_linux_arm64.tar.gz"
-    arm64.sha256 = "4f5dcea27c3f9e2ba30218e7d7039f4df548ded1c470df9eefe00975722aad13"
-    armhf.url = "https://github.com/henrygd/beszel/releases/download/v0.21.2/beszel-agent_linux_arm.tar.gz"
-    armhf.sha256 = "57075d4ae419a50d5d378a23dbc40fef12cf9dedaa4fd2f3fce23620d6ca0a3f"
+    amd64.url = "https://github.com/henrygd/beszel/releases/download/v0.22.0/beszel-agent_linux_amd64.tar.gz"
+    amd64.sha256 = "f3dcf7d7abd8ac7cdca1d6025ec00209e3b8768f87182803c216834e78e4f0b4"
+    arm64.url = "https://github.com/henrygd/beszel/releases/download/v0.22.0/beszel-agent_linux_arm64.tar.gz"
+    arm64.sha256 = "1b2a51bd255c8fc24bcecec6d6ca0895831a6255cb26cfb98f0d38d941a317cf"
+    armhf.url = "https://github.com/henrygd/beszel/releases/download/v0.22.0/beszel-agent_linux_arm.tar.gz"
+    armhf.sha256 = "84a093daf971aef0e67447bb0833b32a05d0caf44c9e3207942df4dd2e84c2f8"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "beszel-agent_linux_amd64.tar.gz"
